@@ -1,0 +1,128 @@
+/* ===== HERO ===== */
+.hero {
+  background: #CBDCEB;
+  padding: 80px 0;
+}
+
+.hero h1 {
+  font-size: 50px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.hero .super {
+  display: block;
+  font-size: 28px;
+  font-weight: lighter;
+}
+
+/* ===== HERO VIDEO ===== */
+.hero-video {
+  max-width: 600px;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.video-hero {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  display: block;
+}
+
+/* ===== CUSTOM BUTTON ===== */
+.btn-custom {
+  background: linear-gradient(45deg, #007bff, #ff4b5c);
+  color: white;
+  font-weight: bold;
+  padding: 12px 28px;
+  border-radius: 30px;
+  border: none;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease-in-out;
+}
+
+.btn-custom:hover {
+  background: linear-gradient(45deg, #0056b3, #e63946);
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+  color: #fff;
+}
+
+/* ===== ABOUT ===== */
+.about {
+  background: white;
+}
+
+.about h2 {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* ===== PRODUK ===== */
+.how {
+  background: #CBDCEB;
+}
+
+.how h2 {
+  font-size: 50px;
+  font-weight: bold;
+}
+
+.card {
+  border-radius: 10px;
+  text-align: center;
+}
+
+/* Logo Produk */
+.logo-img {
+  max-width: 200px;
+  max-height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin: 0 auto;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.logo-img:hover {
+  transform: scale(1.1);
+}
+
+/* ===== LOKASI ===== */
+.lokasi {
+  background: #f8f9fa;
+}
+
+.lokasi h2 {
+  font-size: 40px;
+  font-weight: bold;
+}
+
+.map-container {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 2px solid #e0e0e0;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  background-color: #055e99;
+}
+
+.navbar .nav-link {
+  color: white !important;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.navbar .nav-link:hover {
+  color: #ffcc00 !important;
+}
+
+.nav-link[href^="#"] {
+  pointer-events: none;   
+  cursor: pointer;        
+}
